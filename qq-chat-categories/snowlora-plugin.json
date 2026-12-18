@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "qq-chat-categories",
+  "name": "QQ 聊天分类",
+  "description": "从左侧栏或搜索栏下方快速切换和搜索分类，支持只看未读、自定义分组、未读角标和分类置顶",
+  "version": "1.2.0",
+  "minSnowLora": "0.3.0",
+  "rules": [
+    { "name": "qq-chat-categories-main", "title_contains": "QQ", "script": "load.js", "enabled": true }
+  ]
+}
